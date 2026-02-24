@@ -1,0 +1,278 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "template-header": {
+      "type": "template-header",
+      "disabled": true,
+      "settings": {
+        "full_width": false,
+        "overlay_opacity": 30,
+        "display_description": true
+      }
+    },
+    "rich_test_header_py8bMQ": {
+      "type": "rich-test-header",
+      "blocks": {
+        "heading_aCekKL": {
+          "type": "heading",
+          "settings": {
+            "text": "Frequently Asked Questions",
+            "size": "h1"
+          }
+        },
+        "text_yF9YW7": {
+          "type": "text",
+          "settings": {
+            "text": "<p><em>Your Guide to Magari's Exquisite Interiors</em></p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "heading_aCekKL",
+        "text_yF9YW7"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "rich_text_EkXri6": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_QAwD9U": {
+          "type": "heading",
+          "settings": {
+            "text": "Frequently Asked Questions",
+            "size": "h1"
+          }
+        },
+        "text_tAXjdy": {
+          "type": "text",
+          "settings": {
+            "text": "<p><em>Your Guide to Magari's Exquisite Interiors</em></p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "heading_QAwD9U",
+        "text_tAXjdy"
+      ],
+      "disabled": true,
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "rich_text_79TFjR": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_DXLpVJ": {
+          "type": "heading",
+          "settings": {
+            "text": "Payments",
+            "size": "h4"
+          }
+        }
+      },
+      "block_order": [
+        "heading_DXLpVJ"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "faq": {
+      "type": "collapsible-content",
+      "blocks": {
+        "a82c71ab-5eef-4ac6-8278-42c4bf4565d6": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Can I cancel an order?",
+            "content": "<p>No, we do not have a cancellation policy. In cases where the product on arrival is damaged or defective, we can offer a replacement for the item.</p>",
+            "page": ""
+          }
+        },
+        "aa70895f-8889-4293-8c7d-ff7bc2b81c57": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What is your Refund or Replacement Policy?",
+            "content": "<p>No, we do not have a refund policy. In cases where the product on arrival is damaged or defective, we can offer a replacement for the item.</p>",
+            "page": ""
+          }
+        },
+        "72f09ca5-4337-4a0b-bcd2-0a7af9183034": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What payment types do you accept?",
+            "content": "<p>We accept various payment methods for your convenience, including NEFT/RTGS, credit cards, debit cards, Razor Pay payment links, UPI, and internet banking. Please note that COD is not available.</p>",
+            "page": ""
+          }
+        },
+        "d8b3ed5d-d5cf-4b20-9bed-893f2be8497f": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What should I keep handy for my online transactions?",
+            "content": "<ul><li>For credit cards: Ensure you have your card with the cardholder's name, number, CVV, and expiration date. Additionally, have your 3D secure password, OAC, or OTP ready. </li><li>For debit cards, have your card with the necessary details, including the cardholder's name, number, CVV, and expiration date. You will be directed to the bank site for 3D secure authorization, so keep your OAC, OTP, or IPIN accessible</li><li>For Net Banking: Keep your account number or customer ID handy, along with your IPIN or OTP.</li></ul>",
+            "page": ""
+          }
+        },
+        "5f34dba8-15e0-4aac-91f7-5a103657361d": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is it safe to use my credit card on your site?",
+            "content": "<p>Certainly. Shopping with Magari Furniture is completely safe. We strive to ensure that every credit card transaction occurs within a secure environment. We do not retain your credit card information after your order is complete; rather, it is submitted directly to our banks.</p>",
+            "page": ""
+          }
+        },
+        "fa2985e2-4983-462b-80c8-596d4ae47540": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Do you accept international credit cards?",
+            "content": "<p>No, but we are working on it, and you can expect it in the future.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_8QfT7A": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Do you store my Credit card information?",
+            "content": "<p>No, we do not store your credit card information. We prioritize the security and privacy of our customers' financial data. Not storing credit card information minimizes the risk of data breaches and unauthorized access. Your trust and peace of mind are paramount to us.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_Qqbnhr": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Will my information be sold to third parties?",
+            "content": "<p>No, we do not sell your information to third parties. We are committed to safeguarding your privacy and maintaining the confidentiality of your personal data. Your trust and privacy are of the utmost importance to us.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_G6E4Ga": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Will I be asked to share card information, account information or passwords over phone or email?",
+            "content": "<p>No, you will never be asked to share card information, account details, or passwords over the phone or email. We prioritize the security of your personal information and follow strict protocols to ensure its protection. If you encounter any such request, please report it to us immediately. Your security is our top priority.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_dH4rAn": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What other things should I keep in mind during an online transaction?",
+            "content": "<ul><li>When making a payment via Net Banking, you may be directed to your bank's website. Once your transaction is finalized, you will be redirected back to the Magari Furniture website, where you can review and retain a copy of your order details.</li><li>Please refrain from pressing the browser's back button while the transaction is in progress to ensure a smooth and secure process.</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_idUXtm": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What should I do if a transaction fails?",
+            "content": "<p>Transactions may fail for various reasons. Please ensure the following:</p><ul><li>Verify that the information provided to the payment gatE-Way is accurate, including account details, billing address, and password (for net banking).</li><li>Ensure your Internet connection remains stable throughout the process. If your account has been debited following a payment failure, the amount will be refunded within 7 working days. For any questions or further clarification regarding the above, please feel free to contact us.</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_UAwzMg": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "My computer became unresponsive during the payment process. How can I confirm that my payment was successfully processed?",
+            "content": "<p>All completed transactions will be promptly confirmed through either email or SMS. If you haven't received confirmation via email, we recommend attempting to place your order once more. Alternatively, please reach out to our customer care centre 7348805960 or email  customercare@magari.in</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_GNwY3X": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "My credit card information is not being recognized. What could be the issue?",
+            "content": "<p>Kindly contact your bank or financial institution to investigate any potential errors on their end. If the issue persists, feel free to reach out to our customer care customercare@magari.in or call 7348805960.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_gh8dwz": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Do your prices include Taxes?",
+            "content": "<p>No, the prices displayed on the website do not include taxes. The final amount, inclusive of taxes and other applicable charges, including . shipping, will be calculated during the checkout process.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_CnhPMV": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Do you accept international payments?",
+            "content": "<p>Yes. We accept international payments.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_y4bDmN": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What exactly is an E-Way bill, and is it necessary for my shipment?",
+            "content": "<p>According to GST regulations, any shipment exceeding Rs. 50,000 necessitates an E-Way bill for transportation, both intra- and inter-state. Hence, if your shipment exceeds Rs. 50,000, an E-Way bill will be mandatory.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_qNHz9T": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Am I required to produce the E-Way Bill or provide any documentation for it?",
+            "content": "<p>If you're purchasing our products for personal use, rest assured, we'll take care of generating the E-Way bill for you. To ensure compliance with GST regulations, kindly furnish us with your PAN card and Aadhar card details. Conversely, if you're procuring products for your business and need billing in your company's name, please provide us with your GST number and billing address.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "a82c71ab-5eef-4ac6-8278-42c4bf4565d6",
+        "aa70895f-8889-4293-8c7d-ff7bc2b81c57",
+        "72f09ca5-4337-4a0b-bcd2-0a7af9183034",
+        "d8b3ed5d-d5cf-4b20-9bed-893f2be8497f",
+        "5f34dba8-15e0-4aac-91f7-5a103657361d",
+        "fa2985e2-4983-462b-80c8-596d4ae47540",
+        "collapsible_tab_8QfT7A",
+        "collapsible_tab_Qqbnhr",
+        "collapsible_tab_G6E4Ga",
+        "collapsible_tab_dH4rAn",
+        "collapsible_tab_idUXtm",
+        "collapsible_tab_UAwzMg",
+        "collapsible_tab_GNwY3X",
+        "collapsible_tab_gh8dwz",
+        "collapsible_tab_CnhPMV",
+        "collapsible_tab_y4bDmN",
+        "collapsible_tab_qNHz9T"
+      ],
+      "settings": {
+        "heading": "",
+        "description": "",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    }
+  },
+  "order": [
+    "template-header",
+    "rich_test_header_py8bMQ",
+    "rich_text_EkXri6",
+    "rich_text_79TFjR",
+    "faq"
+  ]
+}

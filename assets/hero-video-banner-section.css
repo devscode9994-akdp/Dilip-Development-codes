@@ -1,0 +1,70 @@
+.hero-video-banner__item iframe,
+.hero-video-banner__item video {
+  width: 100%;
+  border: none;
+  display: block;
+}
+.hero-video-mobile {
+  display: none;
+}
+.hero-video-banner__item,
+.hero-video-desktop {
+  position: relative;
+}
+.hero-video-banner__caption {
+  text-align: center;
+  font-weight: 600;
+  margin: 0;
+  position: absolute;
+  bottom: 14%;
+  left: 8%;
+  color: #ffffff;
+  font-size: 46px;
+}
+/* .hero-video-banner__wrapper.carousel {
+  overflow: hidden;
+}
+.hero-video-banner__item.carousel__slide {
+  width: 100%;
+} */
+
+.image-banner-container img{
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.main-banner-container.carousel__slide {
+    width: 100%;
+}
+
+.hero-video-banner_conatiner .flickity-page-dots{
+  bottom: -40px;
+}
+
+@media (max-width: 767px) {
+  .hero-video-banner__item,
+  .hero-video-mobile {
+    position: relative;
+  }
+  .hero-video-desktop {
+    display: none;
+  }
+  .hero-video-mobile {
+    display: block;
+  }
+  .hero-video-banner__caption {
+    bottom: 16%;
+    left: 8%;
+    font-size: 32px;
+  }
+}
+
+@media (min-width: 768px) {
+  .hero-video-desktop {
+    display: block;
+  }
+  .hero-video-mobile {
+    display: none;
+  }
+}

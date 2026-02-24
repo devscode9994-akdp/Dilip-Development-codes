@@ -1,0 +1,281 @@
+{{ 'hero-video-banner-section.css' | asset_url | stylesheet_tag }}
+
+{%- liquid
+  assign autoplay = section.settings.autoplay
+
+  if autoplay
+    assign autoplay = section.settings.autoplay_length | times: 1000
+  endif
+-%}
+
+<div class="hero-video-banner_conatiner">
+  <div class="hero-video-banner__wrapper {% if section.blocks.size > 1 %}carousel{% endif %}" {% if section.blocks.size > 1 %} data-autoplay="{{ autoplay }}" data-dots="true" data-align="center"{% endif %}>
+    {% for block in section.blocks %}
+      <div class="main-banner-container {% if section.blocks.size > 1 %} carousel__slide{% endif %}">
+        <div class="hero-video-banner__item">
+          {% if block.settings.desktop_hero_video %}
+            <div class="hero-video-desktop">
+              {% if block.settings.desktop_hero_video contains 'youtube'
+                or block.settings.desktop_hero_video contains 'vimeo'
+              %}
+                <iframe
+                  class="hero-video-iframe"
+                  src="{{ block.settings.desktop_hero_video | replace: 'watch?v=', 'embed/' | append: '?enablejsapi=1&autoplay=1&mute=1&loop=1&playlist=' | append: block.settings.desktop_hero_video | split: '/' | last }}"
+                  frameborder="0"
+                  allow="autoplay; fullscreen"
+                  allowfullscreen
+                >
+                </iframe>
+              {% else %}
+                <video class="hero-video desktop-video" playsinline autoplay muted loop>
+                  <source src="{{ block.settings.desktop_hero_video }}" type="video/mp4">
+                </video>
+                {% if section.settings.show_mute_button %}
+                  <button class="video-sound-toggle desktop-toggle" aria-label="Toggle sound">
+                    <span class="icon-muted" style="display: block;">
+                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9 9L5 9C4.44772 9 4 9.44772 4 10V14C4 14.5523 4.44772 15 5 15H9L13 19V5L9 9Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M16 10L20 14M20 10L16 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </span>
+                    <span class="icon-unmuted" style="display: none;">
+                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9 9L5 9C4.44772 9 4 9.44772 4 10V14C4 14.5523 4.44772 15 5 15H9L13 19V5L9 9Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M16 8C17.3333 9.33333 17.3333 14.6667 16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M18.5 5.5C21.5 8.5 21.5 15.5 18.5 18.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </span>
+                  </button>
+                {% endif %}
+              {% endif %}
+            </div>
+          {% endif %}
+
+          {% if block.settings.mobile_hero_video %}
+            <div class="hero-video-mobile">
+              {% if block.settings.mobile_hero_video contains 'youtube'
+                or block.settings.mobile_hero_video contains 'vimeo'
+              %}
+                <iframe
+                  class="hero-video-iframe"
+                  src="{{ block.settings.mobile_hero_video | replace: 'watch?v=', 'embed/' | append: '?enablejsapi=1&autoplay=1&mute=1&loop=1&playlist=' | append: block.settings.mobile_hero_video | split: '/' | last }}"
+                  frameborder="0"
+                  allow="autoplay; fullscreen"
+                  allowfullscreen
+                >
+                </iframe>
+              {% else %}
+                <video class="hero-video mobile-video" playsinline autoplay muted loop>
+                  <source src="{{ block.settings.mobile_hero_video }}" type="video/mp4">
+                </video>
+                {% if section.settings.show_mute_button %}
+                  <button class="video-sound-toggle mobile-toggle" aria-label="Toggle sound">
+                    <span class="icon-muted" style="display: block;">
+                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9 9L5 9C4.44772 9 4 9.44772 4 10V14C4 14.5523 4.44772 15 5 15H9L13 19V5L9 9Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M16 10L20 14M20 10L16 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </span>
+                    <span class="icon-unmuted" style="display: none;">
+                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9 9L5 9C4.44772 9 4 9.44772 4 10V14C4 14.5523 4.44772 15 5 15H9L13 19V5L9 9Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M16 8C17.3333 9.33333 17.3333 14.6667 16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M18.5 5.5C21.5 8.5 21.5 15.5 18.5 18.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </span>
+                  </button>
+                {% endif %}
+              {% endif %}
+            </div>
+          {% endif %}
+
+          {% if block.settings.hero_video_title %}
+            <p class="hero-video-banner__caption">{{ block.settings.hero_video_title }}</p>
+          {% endif %}
+        </div>
+        <div class="image-banner-container">
+          {% if block.settings.desktop_video_banner_image and block.settings.image_url %}
+            <a href="{{ block.settings.image_url }}">
+            {% render 'responsive-picture' 
+              forloop: forloop,
+              desktop_image: block.settings.desktop_video_banner_image, 
+              mobile_image: block.settings.mobile_video_banner_image
+            %}
+            </a>
+          {% endif %}
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+
+<script src="https://www.youtube.com/iframe_api"></script>
+<script>
+  let ytPlayers = [];
+
+  function onYouTubeIframeAPIReady() {
+    document.querySelectorAll('iframe.hero-video-iframe[src*="youtube.com"]').forEach((iframe, index) => {
+      ytPlayers[index] = new YT.Player(iframe, {
+        events: {
+          'onReady': function (event) {
+            // Ready to play
+          }
+        }
+      });
+    });
+  }
+
+  function pauseAllYouTubeVideos() {
+    ytPlayers.forEach(player => {
+      if (player && typeof player.pauseVideo === 'function') {
+        player.pauseVideo();
+      }
+    });
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll(".hero-video-banner__item").forEach((block) => {
+      const desktopVideo = block.querySelector(".desktop-video");
+      const desktopToggle = block.querySelector(".desktop-toggle");
+
+      if (desktopVideo && desktopToggle) {
+        const iconMuted = desktopToggle.querySelector(".icon-muted");
+        const iconUnmuted = desktopToggle.querySelector(".icon-unmuted");
+
+        desktopToggle.addEventListener("click", () => {
+          desktopVideo.muted = !desktopVideo.muted;
+          iconMuted.style.display = desktopVideo.muted ? "block" : "none";
+          iconUnmuted.style.display = desktopVideo.muted ? "none" : "block";
+        });
+      }
+
+      const mobileVideo = block.querySelector(".mobile-video");
+      const mobileToggle = block.querySelector(".mobile-toggle");
+
+      if (mobileVideo && mobileToggle) {
+        const iconMuted = mobileToggle.querySelector(".icon-muted");
+        const iconUnmuted = mobileToggle.querySelector(".icon-unmuted");
+
+        mobileToggle.addEventListener("click", () => {
+          mobileVideo.muted = !mobileVideo.muted;
+          iconMuted.style.display = mobileVideo.muted ? "block" : "none";
+          iconUnmuted.style.display = mobileVideo.muted ? "none" : "block";
+        });
+      }
+    });
+  });
+</script>
+
+<style>
+  .video-sound-toggle {
+    position: absolute;
+    bottom: 20px;
+    left: 90%;
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    z-index: 10;
+    font-size: 14px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .video-sound-toggle svg {
+    width: 24px;
+    height: 24px;
+  }
+  .template-index .hero-video-banner_conatiner .mobile-toggle span {
+    width: unset;
+    height: unset;
+    background: unset;
+    position: unset;
+    top: unset;
+    left: unset;
+    border-radius: unset;
+  }
+</style>
+
+{% schema %}
+{
+  "name": "Hero Video Banner Section",
+  "max_blocks": 4,
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "autoplay",
+      "label": "Auto-rotate slides",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "fade",
+      "label": "Enable fade transition",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_mute_button",
+      "label": "Show mute/unmute button",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "autoplay_length",
+      "min": 3,
+      "max": 10,
+      "step": 1,
+      "unit": "s",
+      "label": "Change slides every",
+      "default": 5
+    }
+  ],
+  "blocks": [
+    {
+      "type": "hero-video",
+      "name": "Hero Video Block",
+      "settings": [
+        {
+          "type": "url",
+          "id": "desktop_hero_video",
+          "label": "Desktop Video URL (YouTube, Vimeo, MP4)"
+        },
+        {
+          "type": "url",
+          "id": "mobile_hero_video",
+          "label": "Mobile Video URL (YouTube, Vimeo, MP4)"
+        },
+        {
+          "type" : "image_picker",
+          "id": "desktop_video_banner_image",
+          "label": "Desktop Video banner image"
+        },
+        {
+          "type" : "image_picker",
+          "id": "mobile_video_banner_image",
+          "label": "Mobile Video banner image"
+        },
+        {
+          "type": "text",
+          "id": "hero_video_title",
+          "label": "Video Title",
+          "default": "Responsive Story"
+        },
+        {
+          "type": "url",
+          "id": "image_url",
+          "label": "Image Link"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Hero Video Banner Section"
+    }
+  ]
+}
+{% endschema %}

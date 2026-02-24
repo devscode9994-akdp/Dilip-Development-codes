@@ -1,0 +1,276 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "template-header": {
+      "type": "template-header",
+      "disabled": true,
+      "settings": {
+        "full_width": false,
+        "overlay_opacity": 30,
+        "display_description": true
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "4139647b-4f0f-4133-9ce4-265b852bea26": {
+      "type": "slideshow",
+      "blocks": {
+        "template--15956051755198__4139647b-4f0f-4133-9ce4-265b852bea26-16691921619e7c1112-0": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Projects_aabf74b1-3ee8-4413-81b7-225e59267797.png",
+            "mobile_image": "shopify://shop_images/Projects_Mobile_3a664e59-ff8a-4b31-bf57-a0ea104ab9f9.png",
+            "subheading": "",
+            "heading": "",
+            "content": "",
+            "slide_link": "",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "accent2",
+            "button_outline": false,
+            "button_text_2": "",
+            "button_link_2": "",
+            "button_color_2": "white",
+            "button_outline_2": true
+          }
+        }
+      },
+      "block_order": [
+        "template--15956051755198__4139647b-4f0f-4133-9ce4-265b852bea26-16691921619e7c1112-0"
+      ],
+      "settings": {
+        "desktop_height": "desktop-height-650",
+        "mobile_height": "mobile-height-500",
+        "content_position": "bottom-left",
+        "text_alignment": "left",
+        "content_size": "medium",
+        "full_width": true,
+        "fade": true,
+        "autoplay": true,
+        "autoplay_length": 5,
+        "overlay_opacity": 0,
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": true
+      }
+    },
+    "rich_test_header_KgW9bd": {
+      "type": "rich-test-header",
+      "blocks": {
+        "subheading_MgaQHc": {
+          "type": "subheading",
+          "settings": {
+            "text": "Exquisite homes personalized"
+          }
+        },
+        "heading_7aBkgx": {
+          "type": "heading",
+          "settings": {
+            "text": "Our Projects",
+            "size": "h1"
+          }
+        },
+        "text_gf3636": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Discover how Magari can transform spaces.</p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_MgaQHc",
+        "heading_7aBkgx",
+        "text_gf3636"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "81f22e03-5bac-4f42-985d-c8ae71d8c15e": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_C76peN": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/007_-_JPEG_-_2048px_for_web_use_-_For_Instagram_Post_Website_Digital_Publications_etc_-_Apr_23_2025_1.jpg",
+            "title": "Abhir Home by Studio MG",
+            "heading_size": "h4",
+            "text": "",
+            "link_label": "Explore",
+            "link": "shopify://metaobjects/projects/abhir-home-by-studio-mg"
+          }
+        },
+        "28af018e-e214-43fb-a5c9-6a234e95562f": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Project__0001_Rustic_House_Aatiras.jpg",
+            "title": "The Rustic house by Aatiras",
+            "heading_size": "h4",
+            "text": "",
+            "link_label": "Explore",
+            "link": "shopify://metaobjects/projects/the-rustic-house-by-aatiras"
+          }
+        },
+        "template--16190073241790__81f22e03-5bac-4f42-985d-c8ae71d8c15e-column-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Amyand.png",
+            "title": "Bangalore Home by Treelight Design",
+            "heading_size": "h4",
+            "text": "",
+            "link_label": "Explore",
+            "link": "shopify://metaobjects/projects/bangalore-home-by-treelight-design"
+          }
+        },
+        "e86dccea-0814-477a-aa0e-b4a112585d00": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Project__0002_MIstyMountain.jpg",
+            "title": "Misty Mountain by Rose Ann",
+            "heading_size": "h4",
+            "text": "",
+            "link_label": "Explore",
+            "link": "shopify://metaobjects/projects/misty-mountain-by-rose-ann"
+          }
+        },
+        "template--16190073241790__81f22e03-5bac-4f42-985d-c8ae71d8c15e-column-3": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Kasu_Vana.png",
+            "title": "Kasu Vana",
+            "heading_size": "h4",
+            "text": "",
+            "link_label": "Explore",
+            "link": "shopify://metaobjects/projects/kasu-vana"
+          }
+        },
+        "c429ee5b-a3b5-47b1-9669-37c736c0529f": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Project__0007_Studio_GSA.jpg",
+            "title": "A Prestige Apartment by Studio GSA",
+            "heading_size": "h4",
+            "text": "",
+            "link_label": "Explore",
+            "link": "shopify://metaobjects/projects/a-prestige-apartment-by-studio-gsa"
+          }
+        },
+        "934c353f-bd83-4c84-9f53-ba22f51786fb": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Project__0000_Sarada_Apartment.jpg",
+            "title": "Apartment By Aviot Architects",
+            "heading_size": "h4",
+            "text": "",
+            "link_label": "Explore",
+            "link": "shopify://metaobjects/projects/apartment-by-aviot-architects"
+          }
+        },
+        "5ecc8a93-8239-4303-898f-d47fd11b0ec1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Project__0003_Mirha.jpg",
+            "title": "Mirha House by Studio MG",
+            "heading_size": "h4",
+            "text": "",
+            "link_label": "Explore",
+            "link": "shopify://metaobjects/projects/mirha-house-by-oriental-living"
+          }
+        },
+        "1cd295e4-656d-4dc7-b9ec-4cdf07ea4ff2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Project__0004_Magnolia.jpg",
+            "title": "Magnolia House",
+            "heading_size": "h4",
+            "text": "",
+            "link_label": "Explore",
+            "link": "shopify://metaobjects/projects/magnolia-house"
+          }
+        },
+        "34073b13-5526-470a-9687-80e9f68391a5": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Project__0005_Magari_Hyderabad.jpg",
+            "title": "Magari Hyderabad Store",
+            "heading_size": "h4",
+            "text": "",
+            "link_label": "Explore",
+            "link": "shopify://metaobjects/projects/magari-hyderabad-store"
+          }
+        },
+        "dd086868-aefd-48c1-ae2c-fbaec80264c5": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Project__0006_Living_Walls.jpg",
+            "title": "Living walls by Treelight Design",
+            "heading_size": "h4",
+            "text": "",
+            "link_label": "Explore",
+            "link": "shopify://metaobjects/projects/living-walls-by-treelight-design"
+          }
+        },
+        "template--16190073241790__81f22e03-5bac-4f42-985d-c8ae71d8c15e-column-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Anil_Nagpal.png",
+            "title": "The Nagpal House",
+            "heading_size": "h4",
+            "text": "",
+            "link_label": "Explore",
+            "link": "shopify://metaobjects/projects/anil-nagpal"
+          }
+        }
+      },
+      "block_order": [
+        "column_C76peN",
+        "28af018e-e214-43fb-a5c9-6a234e95562f",
+        "template--16190073241790__81f22e03-5bac-4f42-985d-c8ae71d8c15e-column-1",
+        "e86dccea-0814-477a-aa0e-b4a112585d00",
+        "template--16190073241790__81f22e03-5bac-4f42-985d-c8ae71d8c15e-column-3",
+        "c429ee5b-a3b5-47b1-9669-37c736c0529f",
+        "934c353f-bd83-4c84-9f53-ba22f51786fb",
+        "5ecc8a93-8239-4303-898f-d47fd11b0ec1",
+        "1cd295e4-656d-4dc7-b9ec-4cdf07ea4ff2",
+        "34073b13-5526-470a-9687-80e9f68391a5",
+        "dd086868-aefd-48c1-ae2c-fbaec80264c5",
+        "template--16190073241790__81f22e03-5bac-4f42-985d-c8ae71d8c15e-column-2"
+      ],
+      "custom_css": [
+        "h4 {font-size: 1.4em;}"
+      ],
+      "settings": {
+        "heading": "",
+        "description": "",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "mobile_swipe": false,
+        "text_alignment": "center",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    }
+  },
+  "order": [
+    "template-header",
+    "main",
+    "4139647b-4f0f-4133-9ce4-265b852bea26",
+    "rich_test_header_KgW9bd",
+    "81f22e03-5bac-4f42-985d-c8ae71d8c15e"
+  ]
+}

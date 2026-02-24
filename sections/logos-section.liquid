@@ -1,0 +1,82 @@
+
+{%- liquid
+	assign disable_top_spacing = section.settings.disable_top_spacing
+	assign disable_bottom_spacing = section.settings.disable_bottom_spacing
+-%}
+
+{{ 'logos-section.css' | asset_url | stylesheet_tag }}
+
+{% if section.blocks.size > 0 %}
+    <div class="row">
+        <section class="main-category-logos-section {% if disable_top_spacing %} section-spacing--disable-top{% endif %}{% if disable_bottom_spacing %} section-spacing--disable-bottom{% endif %}">
+            <div class="logos-wrapper">
+                {% for block in section.blocks %}
+                    <div class="logo-and-text-container">
+                        {% if block.settings.desktop_image_logo or block.settings.mobile_image_logo %}
+                        <div class="logo-container">
+                            {% render 'responsive-picture' 
+                                forloop: forloop,
+                                desktop_image: block.settings.desktop_image_logo, 
+                                mobile_image: block.settings.mobile_image_logo
+                            %}
+                        </div>
+                        {% endif %}
+                        {% if  block.settings.logo_title %}
+                            <span class="logo-title">{{ block.settings.logo_title }}</span>
+                        {% endif %}
+                    </div>
+                {% endfor %}
+            </div>
+        </section>
+    </div>
+{% endif %}
+
+
+{% schema %}
+{
+ "name" : "Main category logos",
+ "settings": [
+    {
+        "type": "checkbox",
+        "id": "disable_top_spacing",
+        "default": false,
+        "label": "Remove top spacing"
+    },
+    {
+        "type": "checkbox",
+        "id": "disable_bottom_spacing",
+        "default": false,
+        "label": "Remove bottom spacing"
+    }
+ ],
+ "blocks": [
+    {
+        "type": "main-category-logo",
+        "name": "Logo",
+        "settings" : [
+            {
+                "type": "image_picker",
+                "id": "desktop_image_logo",
+                "label": "Desktop Logo"
+            },
+            {
+                "type": "image_picker",
+                "id": "mobile_image_logo",
+                "label": "Mobile Logo"
+            },
+            {
+                "type": "text",
+                "id": "logo_title",
+                "label": "Logo title",
+                "default": "Title"
+            }
+        ]
+    }
+ ],
+ "presets" : [
+    {
+        "name": "Main category logos"
+    }
+ ]
+}
+{% endschema %}

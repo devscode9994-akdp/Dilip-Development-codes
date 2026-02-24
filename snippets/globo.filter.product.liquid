@@ -1,0 +1,304 @@
+{% raw %}
+  {% assign root_url = {% endraw %}"{%- if routes.root_url != "/" -%}{{ routes.root_url }}{%- endif -%}"{% raw %} %}
+  {% assign currencyFormat = {% endraw %}{{ shop.money_format | json }}{% raw %} %}
+  {% assign swatch_options = 'Color' | downcase | split: "~~" | uniq  %}
+  {% assign image_options  = '' | downcase | split: "~~" | uniq  %}
+  {% assign text_options   = '' | downcase | split: "~~" | uniq  %}
+  {% assign show_selected_variant_info = true %}
+ 
+  {% assign image_size     = '640x480' %}
+  {% assign images_count   = product.images | size %}
+  {% assign variants_count = product.variants | size %}
+  {% assign options_count  = product.options | size %}
+  {% assign no_image = 'https://cdn.shopify.com/s/images/themes/product-1.png' %}
+
+  {% assign featured_image            = product.featured_image %}
+  {% assign product_price             = product.price %}
+  {% assign product_compare_at_price  = product.compare_at_price %}
+  {% assign second_image_index        = 2 %}
+  {% assign selected_or_first_available_variant = product.selected_or_first_available_variant %}
+  {% assign variant_url = '' %}
+  {% if product.selected_or_first_available_variant %}{% assign variant_url = '?variant=' | append: product.selected_or_first_available_variant.id %}{% endif %}  {% if show_selected_variant_info and product.selected_variant %}
+    {% assign selected_or_first_available_variant = product.selected_variant %}
+    {% assign product_price             = selected_or_first_available_variant.price %}
+    {% assign product_compare_at_price  = selected_or_first_available_variant.compare_at_price %}
+    {% if selected_or_first_available_variant.image %}
+      {% assign featured_image = selected_or_first_available_variant.image %}
+    {% endif %}
+  {% endif %}
+
+  {% for image in product.images %}
+    {% if image.id == featured_image.id %}
+      {% if forloop.index == images_count %}
+        {% assign second_image_index = 1 %}
+      {% else %}
+        {% assign second_image_index = forloop.index | plus: 1 %}
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+
+      {%- assign product_card_product = product -%}
+
+
+{% assign badge_text = '' %}
+{% for tag in product.tags %}
+  {% if tag contains 'badge__' %}
+    {% assign badge_raw = tag | remove: 'badge__' %}
+
+    {% assign badge_text = badge_raw | replace: '_', ' ' %}
+  {% endif %}
+{% endfor %}
+
+<li{% if showPageData %} data-page="{{page}}"{% endif %} class="column">
+  {% liquid
+      assign product_aspect_ratio = settings.product_aspect_ratio
+      assign ratio = 1
+      assign sizes = '298x298,596x596'
+      if product_aspect_ratio == 'adapt'
+          assign ratio = product_card_product.featured_image.aspect_ratio
+          assign sizes = '298x0,596x0'
+      elsif product_aspect_ratio == 'portrait'
+          assign ratio = 0.8
+          assign sizes = '298x350,596x700'
+      endif
+      assign product_content_alignment = settings.product_content_alignment
+  -%}
+  <div class="product-card text-{{ product_content_alignment }}">
+       
+    <figure class="product-featured-image {% if settings.products_hover_image and images_count > 1 %}thb-hover{% endif %}">
+  {% if badge_text != blank %}
+      <span class="badge onsale {{ badge_position }} tag-badge">{{ badge_text }}</span>
+   {% else %}
+      {% assign badge_position = settings.badge_position %}
+      {% unless product_card_product.available %}
+      <span class="badge out-of-stock {{ badge_position }}">{{ themeTranslation.products.product.sold_out }}</span>
+      {% endunless %}
+      {% if product_card_product.compare_at_price > product_card_product.price and product_card_product.available %}
+      <span class="badge onsale {{ badge_position }}">{{ themeTranslation.products.product.on_sale }}</span>
+      {% endif %}
+ {% endif %}
+     
+      <a href="{{ product_card_product.url | within: collection }}{{variant_url}}" title="{{ product_card_product.title | escape }}" class="product-featured-image-link aspect-ratio aspect-ratio--{{ settings.product_aspect_ratio }}" style="--padding-bottom: {{ 1 | divided_by: ratio | times: 100 }}%;">
+        {%- if settings.products_hover_image -%}
+          {%- if images_count > 1 -%}
+            {%- assign class = 'product-secondary-image' -%}
+            {%- assign image = product_card_product.images[1] -%}
+            {%- assign image_sizes = sizes | split: "," -%}
+            {%- capture srcset -%}
+              {%- for size in image_sizes -%}
+                {%- assign small_size = '20x' -%}
+                {%- assign size_array = size | split: "x" -%}
+                {%- assign size_x = size_array[0] | append: 'x' -%}
+                {%- if size_array[1] != "0" -%}
+                  {%- assign size_x = size -%}
+                  {%- assign small_x = size_array[1] | times: 20 | divided_by: size_array[0] | floor -%}
+                  {%- assign small_size = small_size | append: small_x -%}
+                {%- endif -%}
+                {{- image.src | img_url: size_x, crop: 'center' }} {{ size_array[0] }}w,
+              {%- endfor -%}
+            {%- endcapture -%}
+            {%- liquid
+                assign l = srcset | size | minus: 1
+                assign w = image.width
+                assign h = image.height
+                if retina
+                    assign w = image.width | divided_by: 2.0
+                    assign h = image.height | divided_by: 2.0
+                endif
+            -%}
+            <img class="lazyload{% if retina %} retina_size{% endif %} {{ class | escape }}" width="{{ w }}" height="{{ h }}" data-sizes="auto" src="{{- image.src | img_url: small_size, crop: 'center' -}}" data-srcset="{{ srcset | slice: 0, l | strip_newlines -}}" alt="{{ image.alt | escape }}" />
+            <noscript>
+            <img width="{{ image.width }}" height="{{ image.height }}" sizes="auto" src="{{- image.src | img_url: small_size, crop: 'center' -}}" srcset="{{ srcset | slice: 0, l | strip_newlines }}" alt="{{ image.alt | escape }}" loading="lazy" />
+            </noscript>
+          {%- endif %}
+        {%- endif -%}
+              {%- if product_card_product.featured_image -%}
+                {%- assign class = 'product-primary-image' -%}
+                {%- assign image = product_card_product.featured_image -%}
+                {%- assign image_sizes = sizes | split: "," -%}
+                {%- capture srcset -%}
+                  {%- for size in image_sizes -%}
+                    {%- assign small_size = '20x' -%}
+                    {%- assign size_array = size | split: "x" -%}
+                    {%- assign size_x = size_array[0] | append: 'x' -%}
+                    {%- if size_array[1] != "0" -%}
+                      {%- assign size_x = size -%}
+                      {%- assign small_x = size_array[1] | times: 20 | divided_by: size_array[0] | floor -%}
+                      {%- assign small_size = small_size | append: small_x -%}
+                    {%- endif -%}
+                    {{- image.src | img_url: size_x, crop: 'center' }} {{ size_array[0] }}w,
+                  {%- endfor -%}
+                {%- endcapture -%}
+                {%- liquid
+                    assign l = srcset | size | minus: 1
+                    assign w = image.width
+                    assign h = image.height
+                    if retina
+                        assign w = image.width | divided_by: 2.0
+                        assign h = image.height | divided_by: 2.0
+                    endif
+                -%}
+                <img class="lazyload{% if retina %} retina_size{% endif %} {{ class | escape }}" width="{{ w }}" height="{{ h }}" data-sizes="auto" src="{{- image.src | img_url: small_size, crop: 'center' -}}" data-srcset="{{ srcset | slice: 0, l | strip_newlines -}}" alt="{{ image.alt | escape }}" />
+                <noscript>
+                <img width="{{ image.width }}" height="{{ image.height }}" sizes="auto" src="{{- image.src | img_url: small_size, crop: 'center' -}}" srcset="{{ srcset | slice: 0, l | strip_newlines }}" alt="{{ image.alt | escape }}" loading="lazy" />
+                </noscript>
+              {%- else -%}
+                  <div class="thb-placeholder">
+                      {% endraw %}{{ 'image' | placeholder_svg_tag }}{% raw %}
+                  </div>
+              {%- endif -%}
+              {%- if settings.enable_quick_view -%}
+              <a class="product-card-quickview" href="#Product-Drawer" data-product-handle="{{ product_card_product.handle }}" tabindex="-1">
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none" class="quick-view-icon" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M9.96205 9.96248L12.9996 13M11.4999 6.24997C11.4999 9.14945 9.14945 11.4999 6.24997 11.4999C3.35049 11.4999 1 9.14945 1 6.24997C1 3.35049 3.35049 1 6.24997 1C9.14945 1 11.4999 3.35049 11.4999 6.24997Z" stroke="var(--color-accent)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  <svg aria-hidden="true" focusable="false" role="presentation" class="spinner" viewBox="0 0 66 66" xmlns="http://www.w3.org/2000/svg">
+                    <circle class="spinner-path" fill="none" stroke-width="6" cx="33" cy="33" r="30" stroke="var(--color-accent)"></circle>
+                  </svg>
+                  <span>{{ themeTranslation.products.product.quick_view }}</span>
+              </a>
+              {%- endif -%}
+      </a>
+    </figure>
+      <div class="product-card-info">
+          {%- if settings.show_products_vendor -%}
+          <div class="product-card-vendor"><a href="/collections/vendors?q={{product_card_product.vendor | url_encode}}" title="{{ product_card_product.vendor | escape }}">{{ product_card_product.vendor }}</a></div>
+          {%- endif -%}
+        <a href="{{ product_card_product.url | within: collection }}{{variant_url}}" title="{{ product_card_product.title | escape }}" class="product-card-title">{{ product_card_product.title }}</a>
+      {%- assign product = product_card_product -%}
+      {%- liquid
+        if use_variant
+          assign target = product.selected_or_first_available_variant
+        else
+          assign target = product
+        endif
+        assign compare_at_price = target.compare_at_price
+        assign price = target.price | default: 1999
+          assign available = target.available | default: false
+        assign money_price = price | money
+        if settings.currency_code_enabled
+          assign money_price = price | money_with_currency
+        endif
+     
+      -%}
+      {%- if target == product and product.price_varies -%}
+        {%- assign price = money_price -%}
+        {% capture money_price %}from {{ money_price }} {% endcapture %}
+      {%- endif -%}
+      
+      <span class="price">
+          {%- unless product.price_varies == false and product.compare_at_price_varies %}
+              {% if compare_at_price != null %}
+                  <del>
+                      <span class="amount">
+                          {% if settings.currency_code_enabled %}
+                              {{ compare_at_price | money_with_currency }}
+                          {% else %}
+                              {{ compare_at_price | money }}
+                          {% endif %}
+                      </span>
+                  </del>
+              {% endif %}
+          {%- endunless -%}
+          <ins><span class="amount">{{ money_price }}</span></ins>
+          {%- if show_badges -%}
+              <span class="badges">
+                  {%- if compare_at_price > price %}
+                  <span class="badge onsale">
+                  {{ themeTranslation.products.product.on_sale }}
+                </span>
+                  {% endif %}
+                  {%- if available == false -%}
+                <span class="badge out-of-stock">
+                  {{ themeTranslation.products.product.sold_out }}
+                </span>
+                  {% endif %}
+              </span>
+          {% endif %}
+      </span>
+      {%- if settings.show_products_swatches -%}
+      {%- unless variants_count <= 1 -%}
+          {%- for option in product.options -%}
+              {% assign option_name = option.name | downcase | escape %}
+              {% if option_name == 'color' %}
+                  {%- liquid
+                  assign custom_colors = settings.color_swatches | newline_to_br | split: '<br />'
+                  assign key_array = ''
+                  assign val_array = ''
+  
+                  for color in custom_colors
+                      assign key = color | split: ':' | first | rstrip
+                      assign value = color | split: ':' | last | lstrip
+                      assign key_array = key_array | append: ',' | append: key
+                      assign val_array = val_array | append: ',' | append: value
+                  endfor
+  
+                  assign key_array = key_array | remove_first: ',' | strip_newlines | downcase | split: ','
+                  assign val_array = val_array | remove_first: ',' | split: ','
+                  -%}
+                  {% if option.values.size > 1 %}
+                      <div class="product-card-swatches no-js-hidden">
+                          {%- for value in option.values -%}
+                              {% assign active = '' %}
+                              {% assign variant_image = '' %}
+                              {% assign variant_url = '' %}
+                              {% for variant in product.variants %}
+                                  {% if variant.title contains value %}
+                                      {% if variant.image.id == product.featured_image.id %}
+                                          {% assign active = 'active' %}
+                                      {% endif %}
+                                      {% if variant.image %}
+                                          {% assign variant_image = variant.image %}
+                                      {% endif %}
+                                      {% capture variant_url %}{{ root_url }}{{ product.url }}?variant={{ variant.id }}{% endcapture %}
+                                  {% endif %}
+                              {% endfor %}
+                              {%- assign image_sizes = sizes | split: "," -%}
+                              {%- capture srcset -%}
+                                  {%- if variant_image -%}
+                                    {%- for size in image_sizes -%}
+                                      {%- assign small_size = '20x' -%}
+                                      {%- assign size_array = size | split: "x" -%}
+                                      {%- assign size_x = size_array[0] | append: 'x' -%}
+                                      {% if size_array[1] != "0" %}
+                                        {%- assign size_x = size -%}
+                                        {%- assign small_x = size_array[1] | times: 20 | divided_by: size_array[0] | floor -%}
+                                        {%- assign small_size = small_size | append: small_x -%}
+                                      {% endif %}
+                                      {{- variant_image.src | img_url: size_x, crop: 'center' }} {{ size_array[0] }}w,
+                                    {%- endfor -%}
+                                  {%- endif -%}
+                              {%- endcapture -%}
+                              {% assign l = srcset | size | minus: 1 %}
+                              {%- liquid
+                                  assign color_value = value | downcase | escape
+  
+                                  for custom_color in key_array
+                                      if custom_color == color_value
+                                          assign color_value = val_array[forloop.index0]
+                                      endif
+                                  endfor
+  
+                                  if color_value contains '.'
+                                      assign bg_value = color_value | file_url
+                                      assign color_value = 'var(--bg-body)'
+                                  endif
+                              -%}
+                              <div class="product-card-swatch {{ active }}" style="--option-color: {{ color_value | downcase | escape }}; {%- if bg_value -%} --option-color-image: url('{{ bg_value | escape }}');{%- endif -%}" data-srcset="{{- srcset | slice: 0, l | strip_newlines -}}" data-href="{{ variant_url }}">
+                                  <span class="visually-hidden" for="{{ section.id }}-{{ option.position }}-{{ forloop.index0 }}">
+                                      {{ value }}
+                                  </span>
+                              </div>
+                          {%- endfor -%}
+                      </div>
+                  {% endif %}
+              {% endif %}
+          {%- endfor -%}
+      {%- endunless -%}
+  {%- endif -%}
+      {%- if settings.show_products_rating and product_card_product.metafields.reviews.rating != blank -%}
+      <div class="star-rating" style="--star-rating: {{ product_card_product.metafields.reviews.rating }};"></div>
+      {%- endif -%}
+          </div>
+  </div>
+</li>  {% endraw %}

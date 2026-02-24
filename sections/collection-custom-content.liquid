@@ -1,0 +1,15 @@
+{% if collection.metafields.custom.collection_custom_content != blank %}
+  {{ collection.metafields.custom.collection_custom_content }}
+{% endif %}
+
+{% schema %}
+{
+  "name": "Collection Custom Content",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Collection Custom Content"
+    }
+  ]
+}
+{% endschema %}

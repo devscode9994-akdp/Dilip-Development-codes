@@ -1,0 +1,1 @@
+{"sections":{"main-cart":{"type":"main-cart","custom_css":["h1 {font-size: 2.5em;}"],"settings":{"cart_notes_enable":true}},"product-recommendations":{"type":"product-recommendations","settings":{"heading":"You may also like","mobile_swipe":true,"disable_top_spacing":false,"disable_bottom_spacing":false}}},"order":["main-cart","product-recommendations"]}

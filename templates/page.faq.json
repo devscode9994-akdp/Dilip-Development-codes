@@ -1,0 +1,341 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "template-header": {
+      "type": "template-header",
+      "disabled": true,
+      "settings": {
+        "full_width": false,
+        "overlay_opacity": 30,
+        "display_description": true
+      }
+    },
+    "rich_test_header_x7Rt8T": {
+      "type": "rich-test-header",
+      "blocks": {
+        "heading_J4ec8B": {
+          "type": "heading",
+          "settings": {
+            "text": "Frequently Asked Questions",
+            "size": "h1"
+          }
+        },
+        "text_wqWcCB": {
+          "type": "text",
+          "settings": {
+            "text": "<p><em>Your Guide to Magari's Exquisite Interiors</em></p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "heading_J4ec8B",
+        "text_wqWcCB"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "rich_text_EkXri6": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_QAwD9U": {
+          "type": "heading",
+          "settings": {
+            "text": "Frequently Asked Questions",
+            "size": "h1"
+          }
+        },
+        "text_tAXjdy": {
+          "type": "text",
+          "settings": {
+            "text": "<p><em>Your Guide to Magari's Exquisite Interiors</em></p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "heading_QAwD9U",
+        "text_tAXjdy"
+      ],
+      "disabled": true,
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "rich_text_79TFjR": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_DXLpVJ": {
+          "type": "heading",
+          "settings": {
+            "text": "Shipping & Delivery",
+            "size": "h4"
+          }
+        }
+      },
+      "block_order": [
+        "heading_DXLpVJ"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "faq": {
+      "type": "collapsible-content",
+      "blocks": {
+        "a82c71ab-5eef-4ac6-8278-42c4bf4565d6": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How long does it take for delivery?",
+            "content": "<p>Each item has been allocated specific readiness schedules, which can be found on the respective product pages as well as the product listings. The duration from dispatch to delivery varies based on your location.</p>",
+            "page": ""
+          }
+        },
+        "aa70895f-8889-4293-8c7d-ff7bc2b81c57": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "I have a large order, will it take the same amount of time?",
+            "content": "<p>A product's readiness time corresponds to the duration indicated beside each respective product listing. If multiple products with identical readiness times are selected, the order will be prepared within that shared timeframe, regardless of the order size. Delivery timelines are contingent upon the delivery address.</p>",
+            "page": ""
+          }
+        },
+        "72f09ca5-4337-4a0b-bcd2-0a7af9183034": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "I have ordered products with different shipping times together, when will I receive the products?",
+            "content": "<p>Your order will be fulfilled and dispatched as soon as each product becomes available, ensuring that you receive the in-stock items promptly and efficiently. This method helps minimize any delay in receiving your order while ensuring each product reaches you in a timely manner.</p>",
+            "page": ""
+          }
+        },
+        "d8b3ed5d-d5cf-4b20-9bed-893f2be8497f": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How much do I have to pay for delivery?",
+            "content": "<p>Delivery charges, if applicable, will be calculated and displayed during checkout. These charges are based on the delivery pin code you provide.</p>",
+            "page": ""
+          }
+        },
+        "5f34dba8-15e0-4aac-91f7-5a103657361d": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How can I track my order?",
+            "content": "<p>You can monitor the status of your order directly within your account. Additionally, we will provide progress updates via email and WhatsApp. Upon dispatch of your products, you will receive a tracking link for further shipment monitoring.</p>",
+            "page": ""
+          }
+        },
+        "fa2985e2-4983-462b-80c8-596d4ae47540": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "My Order Status is showing 'Pending' in Order History, Is anything wrong?",
+            "content": "<p>An order may display a 'pending' status if it has not yet been advanced to the next stage of the fulfillment process. If any concerns with your order are identified, our team will contact you to discuss appropriate next steps.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_8QfT7A": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How will I know that you've received my order?",
+            "content": "<p>An email will be promptly sent to acknowledge the receipt of your order. Following verification of the products by our team, you will receive a subsequent email confirming that the order has been processed and is in the preparation stage.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_Qqbnhr": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Will I have to sign for my delivery?",
+            "content": "<p>Yes, you will be required to sign a delivery form or Airway Bill (AWB) or Proof of Delivery (POD). This document serves as confirmation that the products you ordered were delivered in satisfactory condition and without defect or damage.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_G6E4Ga": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What if I am not home when my package arrives?",
+            "content": "<p>In the event of an unsuccessful delivery attempt, our team will contact you to reschedule delivery for the following day at a time of your convenience.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_dH4rAn": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Where will the delivery personnel deliver the products? Will they be delivered to my floor?",
+            "content": "<p>Our dedicated delivery team will ensure your goods are delivered to the ground floor of your building or the nearest accessible location. Should you need assistance with deliveries to higher floors, we kindly ask that you make the necessary arrangements. Please note that our logistics partners specialize in ground-floor deliveries, especially for larger products.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_idUXtm": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How do you pack items/products?",
+            "content": "<p>We pack items using both box and crate packing methods. Box packing is suitable for smaller and non-fragile items, while crate packing is specifically used for glass and marble products to provide extra protection during transit.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_UAwzMg": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "I have bought a furniture product from Magari, can you help me assemble it?",
+            "content": "<p>Assembly services are restricted to only certain items (e.g., beds)  and in specific cities. All other products are delivered assembled to you.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_GNwY3X": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Will I receive all the items in my order at the same time?",
+            "content": "<p>Products with identical readiness timelines will be dispatched and delivered together for your convenience. However, if you've ordered items with differing readiness timelines, they will be delivered separately according to their individual readiness, in line with the timing of your order placement.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_gh8dwz": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Can you ship my order through a specific courier company?",
+            "content": "<p>Unfortunately, we cannot ship orders through specific courier companies. However, we have associated with reliable logistics partners to ensure the timely and secure delivery of your order.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_CnhPMV": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Can you expedite my shipment?",
+            "content": "<p>While we're unable to expedite shipments, rest assured that we're committed to delivering your products promptly. Our goal is to stick to our timelines and ensure your satisfaction. If your product is ready ahead of schedule, we'll be sure to notify you promptly, adding to the excitement of receiving your order sooner than expected!</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_y4bDmN": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "The tracking number/AWB that I received is incorrect?",
+            "content": "<p>Typically, courier companies may require up to 48 hours to update their system with the AWB number details. If your package was recently sent, tracking information might only become accessible after 24 to 48 hours. We advise you to attempt tracking your package using the AWB number after 24 hours. However, if it has been over 48 hours since you received the AWB number, we kindly ask you to promptly reach out to our customer care centre 7348805960 or email on customercare@magari.in</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_LxKzBn": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "My order has been shipped, however I have not received my order?",
+            "content": "<p>For the most up-to-date information on your order, please reach out to our support team or our delivery partner directly.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_VhgiUx": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Why does my shipment status shows as Return to Origin (RTO)?",
+            "content": "<p>This may occur if our logistics partners have made multiple unsuccessful delivery attempts. If you are experiencing this issue, please contact our support team.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_LAMPTk": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "My shipment shows delivered but I have not received it?",
+            "content": "<p>Reach out to our customer care centre 7348805960 or email us on customercare@magari.in with your order details, and we will promptly review the order status.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_hWtVJJ": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "My items haven't arrived yet. What can I do?",
+            "content": "<p>Please note that this is only an estimated date of delivery. Your order status is updated for you via email at every step. If you are having trouble reading the emails or if you haven't received any updates, please get in touch with our Customer Care immediately. Call our customer care centre on 7348805960 or email on customercare@magari.in. An email is sent to you after the order is shipped that contains the tracking number and the service provider. Type the tracking number in the tracking section on the website of the service provider. The order status would provide detailed information on your package and the tentative delivery date.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_7i8Chi": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How do I change my shipping address after my order has been placed?",
+            "content": "<p>We kindly ask you call our customer care centre 7348805960 or Email on customercare@magari.in. We will try our best to help you with the change of address only in case the new pincode is serviceable by our logistics partners.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_QpQRKD": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Shipping timeline is over however my product has not been shipped?",
+            "content": "<p>We sincerely apologize for this delay. If your product has not been shipped on time, please call our customer service centre 7348805960 or email on customercare@magari.in. We will take the necessary steps to ensure that you receive your item soon.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_qNHz9T": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What if the packaging of the product is damaged upon delivery?",
+            "content": "<p>Claims for damaged goods must be submitted within 7 days of delivery; failure to do so will render exchange requests ineligible. It's important to note that Magari is not liable for missing or damaged items during self-installation after delivery. Damaged items may be returned within 7 days of delivery; however, requests made beyond this timeframe will not be considered.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_erML48": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Do you ship to other countries?",
+            "content": "<p>No</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "a82c71ab-5eef-4ac6-8278-42c4bf4565d6",
+        "aa70895f-8889-4293-8c7d-ff7bc2b81c57",
+        "72f09ca5-4337-4a0b-bcd2-0a7af9183034",
+        "d8b3ed5d-d5cf-4b20-9bed-893f2be8497f",
+        "5f34dba8-15e0-4aac-91f7-5a103657361d",
+        "fa2985e2-4983-462b-80c8-596d4ae47540",
+        "collapsible_tab_8QfT7A",
+        "collapsible_tab_Qqbnhr",
+        "collapsible_tab_G6E4Ga",
+        "collapsible_tab_dH4rAn",
+        "collapsible_tab_idUXtm",
+        "collapsible_tab_UAwzMg",
+        "collapsible_tab_GNwY3X",
+        "collapsible_tab_gh8dwz",
+        "collapsible_tab_CnhPMV",
+        "collapsible_tab_y4bDmN",
+        "collapsible_tab_LxKzBn",
+        "collapsible_tab_VhgiUx",
+        "collapsible_tab_LAMPTk",
+        "collapsible_tab_hWtVJJ",
+        "collapsible_tab_7i8Chi",
+        "collapsible_tab_QpQRKD",
+        "collapsible_tab_qNHz9T",
+        "collapsible_tab_erML48"
+      ],
+      "settings": {
+        "heading": "",
+        "description": "",
+        "disable_top_spacing": true,
+        "disable_bottom_spacing": false
+      }
+    }
+  },
+  "order": [
+    "template-header",
+    "rich_test_header_x7Rt8T",
+    "rich_text_EkXri6",
+    "rich_text_79TFjR",
+    "faq"
+  ]
+}

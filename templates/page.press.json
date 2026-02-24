@@ -1,0 +1,620 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "rich_test_header_JAkByp": {
+      "type": "rich-test-header",
+      "blocks": {
+        "subheading_7nNRdj": {
+          "type": "subheading",
+          "settings": {
+            "text": "Stories & Interviews"
+          }
+        },
+        "heading_z6fg6j": {
+          "type": "heading",
+          "settings": {
+            "text": "In the Press",
+            "size": "h1"
+          }
+        },
+        "text_UbJ4B8": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Discover how the media has covered us over the years, through timeless designs and inspired projects.</p>",
+            "size": "text-size-regular"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_7nNRdj",
+        "heading_z6fg6j",
+        "text_UbJ4B8"
+      ],
+      "settings": {
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    },
+    "template-header": {
+      "type": "template-header",
+      "disabled": true,
+      "settings": {
+        "full_width": false,
+        "overlay_opacity": 30,
+        "display_description": true
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "c91d8861-5c50-486d-a088-b27baf2589d5": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_dfYjqT": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Screenshot_2025-01-29_at_9.47.34_AM.png",
+            "title": "Elle Decor - IVAI Collection",
+            "heading_size": "h4",
+            "text": "<p>Elle Decor features the IVAI collection by Magari and how it challenges design norm through illusions, textures and artistry.</p>",
+            "link_label": "Read more",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Illusions_textures_and_artistry__The_IVAI_collection_by_Magari_Elle_Decor.pdf?v=1738124029"
+          }
+        },
+        "column_xpYTjt": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Aswan_at_Livingetc_-_square.png",
+            "title": "Livingetc - Aswan Sofa",
+            "heading_size": "h4",
+            "text": "<p>Aswan sofa from the Timeless Collection featured in Livingetc - May 2024 edition</p>",
+            "link_label": "Read more",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Aswan_at_Livingetc_-_May_2024.pdf?v=1715930460"
+          }
+        },
+        "5cc0db30-04a1-4020-9840-ed70223c7a34": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Artboard_1.png",
+            "title": "Elle Decor - Decor Wishlist",
+            "heading_size": "h4",
+            "text": "<p>Magari's <strong>Waakkoo Sofa</strong> from the Massera Collection has been featured in Elle Decor Magazine's  Decor Wishlist.</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Elle_Decor_Novemeber.pdf?v=1702965591"
+          }
+        },
+        "template--15956051755198__c91d8861-5c50-486d-a088-b27baf2589d5-167022501361cbcf6f-0": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Global_Design-Amitha.png",
+            "title": "Global Design News - Aayutha",
+            "heading_size": "h4",
+            "text": "<p>\"Amitha Madan and Agrim Sehgal design a new elegant collection for Magari.\"</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Global-Design-_Amitha-Madan-and-Agrim-Singhal-design-a-new-elegant-collection-for-Indian-brand-Magari.pdf?v=1702965587"
+          }
+        },
+        "template--15956051755198__c91d8861-5c50-486d-a088-b27baf2589d5-167022501361cbcf6f-1": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Suthern_Simplicity_-_Aayutha.png",
+            "title": "Southern Simplicity",
+            "heading_size": "h4",
+            "text": "<p>\"Magari's Aayutha collection takes a deep dove into history.\"</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Southern_simplicity_Home_Design_Trends_Digital_Issue_May_2021-1-pages-deleted.pdf?v=1702965495"
+          }
+        },
+        "template--15956051755198__c91d8861-5c50-486d-a088-b27baf2589d5-167022501361cbcf6f-2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Dezeen_-_Aayutha.png",
+            "title": "Dezeen - Aayutha",
+            "heading_size": "h4",
+            "text": "<p>\"Amitha Madan and Agrim Seghals Aayutha collection draws on Tamil history and culture.\"</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Dezeen_Aayutha-low-seated-dining-table-and-Kelir-chair-for-Magari-2-1.pdf?v=1702988978"
+          }
+        },
+        "9395a4f0-329b-4e4c-8bea-4628b307d847": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/AD_-_Bengalore_penthouse.jpg",
+            "title": "AD - Penthouse by Treelight",
+            "heading_size": "h4",
+            "text": "<p>\"This duplex penthouse envisioned by Treelight Design is the perfect inside-outside space\"</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/AD_-_Bangalore_Penthouse_-This-sprawling-penthouse-makes-a-convincing-case-for-living-with-nature-_-Architectural-Digest-India_compressed.pdf?v=1702989060"
+          }
+        },
+        "46d4fa88-6531-4b8c-9d22-bbe92f1bc18f": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/stir-world-Living_Walls.jpg",
+            "title": "Stir World - Living Walls",
+            "heading_size": "h4",
+            "text": "<p>\"The Living Walls penthouse in India is met with harmonious pops of colour and texture via muted décor and furniture.\"</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Stir_World_-Living-Walls-residence-by-Treelight-Design.pdf?v=1702989002"
+          }
+        },
+        "cd0d624f-0fb8-44d0-b1be-b63520bd7bbb": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Elle_Decor_Aayutha.jpg",
+            "title": "Elle Decor - Aayutha",
+            "heading_size": "h4",
+            "text": "<p>\"Magari’s exclusive Aayutha collection is an ode to timeless tradition andmeaningful living\"</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Elle_Decor_-_Aayutha.pdf?v=1702992531"
+          }
+        },
+        "31940c1b-ad55-4468-8b07-94c32ebec7a5": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/AD_-_Aayutha.jpg",
+            "title": "AD - Aayutha",
+            "heading_size": "h4",
+            "text": "<p>\"The blend of culture and tradition witnessed in ancient India’s Sangam age is the core inspiration for the collection’s handcrafted offerings \"</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/AD-Aayutha.pdf?v=1702989713"
+          }
+        },
+        "6c56ef74-231b-4c95-834f-aa56d90ab75b": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Elle_Decor_-_Amitha.jpg",
+            "title": "Elle Decor - Treelight Design",
+            "heading_size": "h4",
+            "text": "<p>\"Amitha Madan of Treelight Design fashions this Bengaluru penthouse into a largecanvas of textural elements\"</p>",
+            "link_label": "Read  More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Elle_Decor_-_Amitha.pdf?v=1702989742"
+          }
+        },
+        "4613d017-6d28-492a-a20d-16d455a762d4": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/AD_discover-Athens.jpg",
+            "title": "AD Discover - Athens Armchair",
+            "heading_size": "h4",
+            "text": "<p>The Athens armchair by Magari featured by Architecture Digest - Discover.</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/AD_discover-Athens.pdf?v=1702992420"
+          }
+        },
+        "3a8116ee-e2a8-45d5-8886-6efa302055c2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/india_today_Home.jpg",
+            "title": "IT Home - Keeping it Simple",
+            "heading_size": "h4",
+            "text": "<p>\"Muted tones and straight lines are offset by pops of gold and the raw brick wall texture.\"</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/india_today-home.pdf?v=1702990006"
+          }
+        },
+        "6952876c-5431-474d-aac5-db2927a73b8a": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/betterinteriors.jpg",
+            "title": "Better Interiors - Rustic Bliss",
+            "heading_size": "h4",
+            "text": "<p>\"Old-world brick walls, a staggering metal door in pale green with a mini wood-framed glass window and a non-descript logo.\"</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/betterinteriors.pdf?v=1702992365"
+          }
+        },
+        "da74941a-1dfd-420a-825a-442b0e063944": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Elle_Decor-Buzz.jpg",
+            "title": "Elle Decor Buzz - Hidden Gem",
+            "heading_size": "h4",
+            "text": "<p>\"Magari is a good way to start the hunt to revamp your space.\"</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Elle_Decor-Buzz.pdf?v=1702991324"
+          }
+        },
+        "83a56ae5-0b60-4713-b8bb-255d1c36303f": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Brown_Paper_Bag.jpg",
+            "title": "BPB - Magari Bangalore",
+            "heading_size": "h4",
+            "text": "<p>\"This couch will be on the top of your wish list at this new furniture and home store in Indiranagar.\"</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Brown-Paper-Bag_compressed.pdf?v=1702991323"
+          }
+        },
+        "11f8f07a-5894-46bf-90ba-a9ca81ea28d3": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Little_Black_Book.jpg",
+            "title": "LBB - Magari Bangalore",
+            "heading_size": "h4",
+            "text": "<p>\"Retro furniture and vintage radios at this cool store in Indiranagar.\"</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/LLB_compressed.pdf?v=1702991323"
+          }
+        },
+        "22302e66-06ec-4caa-b265-503bd41b8163": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/idecorama.jpg",
+            "title": "iDecorama - Magari Bangalore",
+            "heading_size": "h4",
+            "text": "<p>\"The store has been launched as a one-stop solution for interior design and décor needs.\"</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/idecorama_compressed.pdf?v=1702991701"
+          }
+        },
+        "bd6062d8-0369-4a52-b903-d25528b1aca5": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Ideal_Home_and_Garden.jpg",
+            "title": "IT Store - Home Makeovers",
+            "heading_size": "h4",
+            "text": "<p>\"Magari in Bengaluru is a design-printed store that has an array of design solutions under one roof.\"</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Ideal_Home_and_Garden.pdf?v=1702991689"
+          }
+        },
+        "7d538797-51a5-4a30-becc-b2f413477d7e": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Indian_Express_Indulge.jpg",
+            "title": "IE Indulge - Magari Bengaluru",
+            "heading_size": "h4",
+            "text": "<p>\"The interior of the space is bright with brick walls and retro-chic touches.\"</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Indulge_compressed.pdf?v=1702991685"
+          }
+        },
+        "e5a5dd33-5ee4-4509-b773-3620e684c9f2": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Home_Vs_House.jpg",
+            "title": "homevshouse - Magari Bangalore",
+            "heading_size": "h4",
+            "text": "<p>\"Magari is a hotbed of creativity and innovation.\"</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/homevshouse_compressed.pdf?v=1702991859"
+          }
+        },
+        "ba5d9ffa-843a-4a1b-9217-3c75eaa30605": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/AD-oasis.jpg",
+            "title": "AD - Magnolia House",
+            "heading_size": "h4",
+            "text": "<p>\"The house is designed to feel like a soft, lush oasis on the garden city.\"</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/AD_Oasis.pdf?v=1702991859"
+          }
+        },
+        "3f45f6b5-7552-4537-9f4e-ae2ee68f4b26": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/YS.jpg",
+            "title": "YourStory - The Story of Magari",
+            "heading_size": "h4",
+            "text": "<p>\"Magari's products are unique because the newer designs are a modern retake of traditional ones\"</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/yourstory_compressed.pdf?v=1702991859"
+          }
+        },
+        "fe447fc5-42d8-4d3c-9d32-9e303c902e53": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Vishal_Interview.png",
+            "title": "The Sindhian - Vishal Wadhwa",
+            "heading_size": "h4",
+            "text": "<p>\"Now renowned in the furnishing industry, Vishal was well accustomed to its nuances.\"</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Vishals-interview-in-The-Sindhian.pdf?v=1702992066"
+          }
+        },
+        "3e28401a-eda5-4ede-89cf-b972ac9a612b": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/LivingTech_Chairs.jpg",
+            "title": "Livingetc - Dining Design",
+            "heading_size": "h4",
+            "text": "<p>\"Everyone will want a seat <br/>at the table when it looks as <br/>good as this\"</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Livingetc_Oct_2023_Edition.pdf?v=1702992142"
+          }
+        },
+        "column_wCHeqt": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Ivai_featured_in_Elle_decor.jpg",
+            "title": "IVAI Collection featured in elle decor",
+            "heading_size": "h4",
+            "text": "<p>\"Elle Décor features Magari’s latest collection, IVAI—an exploration of illusions, textures, and artistry that redefines design norms.\"</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/IVAI_Collection_featured_in_elle_decor.pdf?v=1756189069"
+          }
+        },
+        "column_7RzDKz": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Magari_x_AAD_in_Architectural_Digest.jpg",
+            "title": "Magari x AAD featured in Architectural digest ",
+            "heading_size": "h4",
+            "text": "<p>\"Architectural Digest features the collaboration between Magari and architect Amaresh Anand—where local craft traditions meet human-centred design.\"</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Magari_xAAD_featured_in_Architectural_digest.pdf?v=1756189184"
+          }
+        },
+        "column_t9hNyG": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Magari_x_AAD_in_Living_tc.jpg",
+            "title": "Magari x AAD featured in Living etc ",
+            "heading_size": "h4",
+            "text": "<p>\"Living Etc features the nine-piece capsule by Magari and Amaresh Anand Design—where storytelling transforms timber, glass, and fabric into modern heirlooms.\"</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Livingetc_June_2025_AAD_x_Magari_1_1.pdf?v=1756184614"
+          }
+        },
+        "column_BgkknN": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Living_ETC_2024_April.jpg",
+            "title": "Magari featured in Living etc",
+            "heading_size": "h4",
+            "text": "<p>\"Living Etc features the latest collaboration between architect Amaresh Anand and Magari—crafted for the modern home while remaining deeply rooted in context.\"</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/LIVING_ETC_2024_APRIL_SPREAD_1_1_1.pdf?v=1757324944"
+          }
+        },
+        "column_9dAgWB": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Magari_featured_in_Elle_Decor.jpg",
+            "title": "Magari featured in Elle decor ",
+            "heading_size": "h4",
+            "text": "<p>\"Elle Décor features the Hampi Table from the Magari x AAD collection.\"</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Magari_Feature-_April_May_24_1.pdf?v=1756184839"
+          }
+        },
+        "column_Ftadgn": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Chennai_Store_Featured.jpg",
+            "title": "Chennai store featured",
+            "heading_size": "h4",
+            "text": "<p>\"Magari’s new Chennai store launch garners press coverage across multiple media platforms.\"</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Chennai_store_featured.pdf?v=1756190992"
+          }
+        },
+        "column_9PFLXa": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/1_Architect_Digest_1.png",
+            "title": "Architect digest - Magari Kochi",
+            "heading_size": "h4",
+            "text": "<p>Magari Expands Footprint with a New Experiential Store in Kochi — featured in Architect digest.</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/AD_article.pdf?v=1762928534"
+          }
+        },
+        "column_7EJ993": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/2_Manorama_Online.jpg",
+            "title": "Manorama Online - Magari Kochi",
+            "heading_size": "h4",
+            "text": "<p>Design Meets Craftsmanship: Magari Opens Its Doors in Kochi - Featured in Manorama online.</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Manorama_online_1.pdf?v=1762928725"
+          }
+        },
+        "column_NzQQTB": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/3_Kerela_Sabdam_2.jpg",
+            "title": "Kerala sabdam - Magari Kochi",
+            "heading_size": "h4",
+            "text": "<p>Magari Brings Its Signature Contemporary Aesthetic to Kerala - Featured in Kerala sabdam.</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/kerala_shabdam.pdf?v=1762928999"
+          }
+        },
+        "column_86GVty": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/4_-_Kerela_Pranamam.jpg",
+            "title": "Kerala Pranamam - ​Magari Kochi",
+            "heading_size": "h4",
+            "text": "<p>Inside Magari’s New Kochi Store: A Celebration of Design Featured in Kerala Pranamam</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/kerala_pramanam.pdf?v=1763012828"
+          }
+        },
+        "column_nE7jDf": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/5_-_Manorama__1.jpg",
+            "title": "Malayala Manorama - Magari kochi",
+            "heading_size": "h4",
+            "text": "<p>Magari’s Kochi Launch Showcases Artisanal Furniture and Modern Design - Featured in Malayala Manorama</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Malayala_Manorama.pdf?v=1763012955"
+          }
+        },
+        "column_XbjJ7a": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/7_Commercial_Design_India.jpg",
+            "title": "Commercial design India - Magari Kochi",
+            "heading_size": "h4",
+            "text": "<p>A New Design Destination: Magari Debuts in Kochi -Featured in Commercial design india.</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Commercial_Design_India.pdf?v=1763013134"
+          }
+        },
+        "column_ggnzR6": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/8_The_Style_List_1.jpg",
+            "title": "The Style List - Magari Kochi",
+            "heading_size": "h4",
+            "text": "<p>Magari Launches Kochi Store with a Blend of Craft, Comfort, and Creativity - Featured in The Style List</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/The_stylist.pdf?v=1763013393"
+          }
+        },
+        "column_bzU3CU": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/9_-_Living_Etc_1.jpg",
+            "title": "Living Etc - Magari Kochi",
+            "heading_size": "h4",
+            "text": "<p>Magari Expands South India Presence with Elegant Kochi Store Opening = Featured in Living etc</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Living_etc.pdf?v=1763013527"
+          }
+        },
+        "column_Ncf8ch": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/10_Stir_World.jpg",
+            "title": "Stir World - Magari Kochi",
+            "heading_size": "h4",
+            "text": "<p>Experience Timeless Design at Magari’s Newly Opened Kochi Store - Featured in Stir world</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Stir_world.pdf?v=1763013943"
+          }
+        },
+        "column_Qi7DJf": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/11_Dhanam_Business_Digital.jpg",
+            "title": "Dhanam Business - Magari Kochi",
+            "heading_size": "h4",
+            "text": "<p>Magari Introduces Kochi to Its Curated World of Furniture and Decor  - Featured in Dhanam Business</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Dhanam_Business_Digital.pdf?v=1763014262"
+          }
+        },
+        "column_DD63FJ": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/12_Deshabhimani_Print.jpg",
+            "title": "Deshabhimani - Magari Kochi",
+            "heading_size": "h4",
+            "text": "<p>Kochi Welcomes Magari: A Space Where Design Tells a Story - Featured in Deshabhimani</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Deshabhimani.pdf?v=1763014611"
+          }
+        },
+        "column_HrFGHi": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/14_New_Age_Print.jpg",
+            "title": "Chandrika - Magari Kochi ",
+            "heading_size": "h4",
+            "text": "<p>A New Chapter for Magari: The Kochi Store Launch - Featured in Chandrika.</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Chandrika.pdf?v=1763014763"
+          }
+        },
+        "column_yWnQzi": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/15_-_Deepika.jpg",
+            "title": "Deepika - Magari Kochi",
+            "heading_size": "h4",
+            "text": "<p>Where Art and Living Intersect: Magari’s Latest Store Launches in Kochi - Featured in Deepika</p>",
+            "link_label": "Read More",
+            "link": "https://cdn.shopify.com/s/files/1/0630/4133/9582/files/Deepika.pdf?v=1763014884"
+          }
+        }
+      },
+      "block_order": [
+        "column_dfYjqT",
+        "column_xpYTjt",
+        "5cc0db30-04a1-4020-9840-ed70223c7a34",
+        "template--15956051755198__c91d8861-5c50-486d-a088-b27baf2589d5-167022501361cbcf6f-0",
+        "template--15956051755198__c91d8861-5c50-486d-a088-b27baf2589d5-167022501361cbcf6f-1",
+        "template--15956051755198__c91d8861-5c50-486d-a088-b27baf2589d5-167022501361cbcf6f-2",
+        "9395a4f0-329b-4e4c-8bea-4628b307d847",
+        "46d4fa88-6531-4b8c-9d22-bbe92f1bc18f",
+        "cd0d624f-0fb8-44d0-b1be-b63520bd7bbb",
+        "31940c1b-ad55-4468-8b07-94c32ebec7a5",
+        "6c56ef74-231b-4c95-834f-aa56d90ab75b",
+        "4613d017-6d28-492a-a20d-16d455a762d4",
+        "3a8116ee-e2a8-45d5-8886-6efa302055c2",
+        "6952876c-5431-474d-aac5-db2927a73b8a",
+        "da74941a-1dfd-420a-825a-442b0e063944",
+        "83a56ae5-0b60-4713-b8bb-255d1c36303f",
+        "11f8f07a-5894-46bf-90ba-a9ca81ea28d3",
+        "22302e66-06ec-4caa-b265-503bd41b8163",
+        "bd6062d8-0369-4a52-b903-d25528b1aca5",
+        "7d538797-51a5-4a30-becc-b2f413477d7e",
+        "e5a5dd33-5ee4-4509-b773-3620e684c9f2",
+        "ba5d9ffa-843a-4a1b-9217-3c75eaa30605",
+        "3f45f6b5-7552-4537-9f4e-ae2ee68f4b26",
+        "fe447fc5-42d8-4d3c-9d32-9e303c902e53",
+        "3e28401a-eda5-4ede-89cf-b972ac9a612b",
+        "column_wCHeqt",
+        "column_7RzDKz",
+        "column_t9hNyG",
+        "column_BgkknN",
+        "column_9dAgWB",
+        "column_Ftadgn",
+        "column_9PFLXa",
+        "column_7EJ993",
+        "column_NzQQTB",
+        "column_86GVty",
+        "column_nE7jDf",
+        "column_XbjJ7a",
+        "column_ggnzR6",
+        "column_bzU3CU",
+        "column_Ncf8ch",
+        "column_Qi7DJf",
+        "column_DD63FJ",
+        "column_HrFGHi",
+        "column_yWnQzi"
+      ],
+      "custom_css": [
+        "h4 {font-size: 1.4em;}",
+        "p {font-size: 0.8em; font-style: italic;}"
+      ],
+      "settings": {
+        "heading": "",
+        "description": "",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "enable_slider": false,
+        "mobile_swipe": false,
+        "text_alignment": "center",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    }
+  },
+  "order": [
+    "rich_test_header_JAkByp",
+    "template-header",
+    "main",
+    "c91d8861-5c50-486d-a088-b27baf2589d5"
+  ]
+}
